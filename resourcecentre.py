@@ -158,7 +158,7 @@ def go():
             display_counts()
         else:
             print("Invalid choice.")
-    choice = menu()
+        choice = menu()
     
     print("Good bye.")
 
